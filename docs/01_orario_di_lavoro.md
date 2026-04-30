@@ -1,52 +1,35 @@
 # Orario di Lavoro, Flessibilità e Banca Ore (CCNL Credito)
 
 ## 1. Premessa e Normativa di Riferimento
-La nostra Banca opera secondo le disposizioni previste dal Contratto Collettivo Nazionale di Lavoro (CCNL) e dagli Accordi Integrativi Aziendali. Tali accordi definiscono la gestione del tempo di lavoro, allo scopo di conciliare al meglio le esigenze organizzative, l'efficienza dei servizi offerti alla Clientela e l'equilibrio vitaprivata-lavoro (work-life balance) del personale. Tutte le regole esposte si applicano ai dipendenti con contratto a tempo indeterminato e determinato, fatti salvi specifici richiami per il personale esentato (es. Dirigenti).
+L'Azienda adotta un'articolazione dell'orario di lavoro conforme alle disposizioni del Contratto Collettivo Nazionale di Lavoro (CCNL) del settore del credito e agli accordi integrativi aziendali. Tali normative sono pensate per conciliare le esigenze operative e di business con il benessere organizzativo e l'equilibrio tra vita privata e lavorativa (work-life balance) dei dipendenti.
 
-## 2. Orario di lavoro Normale e Settimanale
-L’orario di lavoro standard per il personale inquadrato nelle Aree Professionali e Quadri Direttivi è stabilito in **37,5 ore settimanali**. Di norma, l’orario è distribuito su cinque giorni lavorativi, dal lunedì al venerdì.
-Per il Direttore di Filiale o preposti al coordinamento, nonché per il personale inquadrato con gradi direzionali alti, si applica il principio della "non soggezione a rigidi vincoli di orario", pur garantendo la presenza correlata alle esigenze della sede o filiale di appartenenza. 
+## 2. Orario Normale Settimanale
+Per il personale inquadrato nelle Aree Professionali e nei Quadri Direttivi, l’orario standard di lavoro è stabilito in 37,5 ore settimanali, distribuite di norma su cinque giornate lavorative (dal lunedì al venerdì). Per i colleghi direzionali (es. Direttori di Filiale o Dirigenti) è applicato il principio della flessibilità senza rigidi vincoli di orario, nel rispetto delle esigenze della struttura di appartenenza.
 
-## 3. Flessibilità dell'orario e Fasce di Presenza Obbligatoria
-Al fine di rispondere alle moderne dinamiche familiari, la Banca adotta un modello di flessibilità articolato su fasce orarie.
-- **Ingresso elastico:** consentito dalle ore 07:30 alle ore 09:30.
-- **Uscita elastica:** consentita dalle ore 16:30 alle ore 19:30 (purché sia rispettato il monte orario previsto al netto della pausa pranzo).
-- **Core Hours (Presenza obbligatoria):** Tutti i colleghi sono tenuti ad essere operativi (sia in sede che in Smart Working) nelle fasce orarie che vanno dalle 09:30 alle 12:30 e dalle 14:30 alle 16:30, per consentire riunioni strategiche, scambi di consegne e continuità operativa.
-Il recupero o lo smaltimento dei saldi orari positivi/negativi generati dalla flessibilità deve avvenire preferibilmente all'interno dello stesso mese solare.
+## 3. Flessibilità dell'Orario nelle Direzioni Centrali
+Al fine di favorire la massima elasticità, per le strutture di Direzione Centrale è previsto un orario flessibile giornaliero articolato attraverso fasce di ingresso e uscita e "core hours":
+- **Fascia di ingresso:** consentita tra le 07:30 e le 09:30.
+- **Fascia di uscita:** consentita tra le 16:30 e le 19:30, a condizione che sia garantita la copertura oraria giornaliera prescritta.
+- **Fasce di presenza obbligatoria (Core Hours):** Le fasce orarie comprese tra le 09:30 e le 12:30 e tra le 14:30 e le 16:30 sono considerate ad alta operatività. In questi intervalli è obbligatoria la presenza lavorativa (sia essa in sede o in Lavoro Agile).
 
-## 4. Orario nella Rete Commerciale e Sportelli
-Per le Filiali e gli Sportelli aperti al pubblico, l'articolazione dell'orario differisce da quello delle Direzioni Centrali.
-- **Orario di Sportello:** di norma dalle 08:20 alle 13:20 e dalle 14:30 alle 16:00.
-- **Orario di Lavoro del dipendente:** generalmente dalle 08:00 alle 16:30, comprensivo di attività di pre-apertura e post-chiusura (carico/scarico casse, quadratura registri e consulenza).
-- **Filiali Hub e Sabato:** Laddove previsto dagli accordi sindacali, particolari filiali dette "Hub" prevedono un orario esteso (es. chiusura sportello posticipata o apertura il sabato mattina). In questi casi è prevista una turnazione pianificata con turni prestabiliti ogni quadrimestre. Ai dipendenti per i quali è richiesto l'operato di sabato spetta un'indennità specifica e il riposo settimanale compensativo in un giorno infrasettimanale.
+## 4. Orario nella Rete Commerciale e Filiali
+L'orario per i dipendenti operanti presso la rete di sportelli è strutturato in funzione del servizio al pubblico:
+- **Orario di Sportello:** solitamente compreso tra le 08:20 e le 13:20 e tra le 14:30 e le 16:00.
+- **Orario Lavorativo:** dalle 08:00 alle 16:30, comprensivo del tempo necessario per la pre-apertura e post-chiusura (quadratura casse e pratiche).
+Ulteriori disposizioni sono previste per le cosiddette "Filiali Hub" ad orario esteso o aperte il sabato mattina. Tali casistiche prevedono specifiche indennità e riposi compensativi come da accordo sindacale. 
 
 ## 5. Pausa Pranzo e Buoni Pasto
-La pausa pranzo è obbligatoria e non può essere omessa per anticipare l'uscita, essendo prescritta dalla legge per il recupero delle energie psico-fisiche.
-- **Durata:** Il CCNL stabilisce una pausa minima di 30 minuti, estendibile fino a 2 ore, e normalmente collocata tra le ore 12:30 e le ore 14:30.
-- **Buoni Pasto (Ticket Restaurant):** Per ogni singola giornata di effettiva presenza (anche di mezza giornata purché ricopra le ore a cavallo del pasto aziendale), la Banca eroga un buono pasto elettronico del valore concordato in sede integrativa aziendale (attualmente fissato a 8,00 Euro). I buoni pasto sono riconosciuti anche nelle giornate di Smart Working.
+La pausa pranzo ha una durata minima stabilita dal CCNL di 30 minuti (estendibile fino a 2 ore) ed è obbligatoria per legge. Di consueto, essa viene fruita nella fascia che va dalle 12:30 alle 14:30. A fronte dell'effettiva presenza lavorativa superiore a un determinato limite orario giornaliero, l'Azienda eroga un Buono Pasto elettronico (il cui importo è definito in via integrativa), valido anche nelle giornate lavorate in regime di Smart Working.
 
-## 6. Lavoro Straordinario, Festivo e Notturno
-Le prestazioni eccedenti il normale orario di lavoro giornaliero o settimanale devono, di prassi, avere carattere di eccezionalità ed essere sempre preventivamente autorizzate dal Responsabile della funzione aziendale (Line Manager). 
-- **Straordinario diurno:** remunerato con una maggiorazione in busta paga, o convertito in ore di recupero (Banca delle Ore) su richiesta del lavoratore.
-- **Straordinario festivo e notturno:** In casi inderogabili legati ad aggiornamenti dei sistemi core-banking o release, il personale preposto svolge turnazioni notturne. Questa tipologia di lavoro prevede una forte maggiorazione della tariffa oraria e il correlativo riposo compensativo, a tutela del dipendente. L'adesione a lavori eccezionali in giornata domenicale prevede lo statuto del giorno sostitutivo di riposo entro i giorni consecutivi.
+## 6. Lavoro Straordinario e Banca delle Ore
+Eventuali prestazioni di lavoro straordinario devono sempre rispondere a requisiti di reale necessità operativa ed essere preventivamente autorizzate dal Responsabile di struttura.
+Le ore di straordinario effettuate possono essere retribuite integralmente oppure convogliate, secondo l'istituto contrattuale della **Banca delle Ore**, in un conto nominativo (fino a un massimo stabilito per anno solare, solitamente 50/100 ore). La Banca delle Ore permette al dipendente di convertire lo straordinario in permessi di riposo compensativi, smaltibili a ore intere o a giornate e rendicontabili nel cruscotto assenze.
 
-## 7. Banca delle Ore e Recupero Riposi
-La Banca delle Ore è un istituto derivante dal CCNL finalizzato ad accumulare in un "conto ore" un ammontare pari alle prime 50 o 100 ore di lavoro straordinario effettuate nell’anno solare dal personale appartenente alle aree professionali.
-Questo salvadanaio consente un recupero di riposi compensativi al posto del pagamento in stipendio.
-- **Condizioni di smaltimento:** I riposi possono essere fruiti per intere giornate, mezze giornate, o riduzione di singole ore, previa intesa coi responsabili d'ufficio e secondo le necessità organizzative previste. Al superamento dei mesi di conguaglio consentiti, le ore residue in banca ore e non usufruite possono essere monetizzate e regolarmente assoggettate fiscalmente a fine anno di esercizio.
+## 7. Turnazioni e Reperibilità
+Per particolari uffici ad alta continuità (es. Operations Data Center, Cybersecurity, Facility Management) è possibile l'attuazione di turnazioni (es. H24) o di schemi di reperibilità. Quest'ultima garantisce la disponibilità del dipendente al di fuori del consueto orario lavorativo per interventi di natura eccezionale o incidenti gravi, a fronte della corresponsione di un'indennità specifica e conformemente al diritto al riposo normato dalla legge europea sui turni.
 
-## 8. Lavoro a Tempo Parziale (Part-Time)
-L’Azienda favorisce l'introduzione dell'orario part-time per specifiche esigenze dei dipendenti che affrontino ragioni personali/familiari.
-Esistono 3 modalità principali di part-time:
-- **Orizzontale:** Riduzione del numero di ore per ogni singola giornata (es: dalle 08:30 alle 13:30 dal lunedì al venerdì, senza pausa pranzo).
-- **Verticale:** Lavoro a tempo pieno solo per alcuni giorni a settimana (es. solo lunedì, mercoledì, e venerdì).
-- **Misto:** Combinazione di ambedue.
-L’accoglimento delle richieste di trasformazione del contratto segue priorita stabilite dalla legislazione speciale e dalle disponibilità definite da Intesa Sindacale del plafond aziendale di percentuali dipendenti in contratto atipico o ridotto. 
+## 8. Part-Time (Lavoro a Tempo Parziale)
+L'istituto del part-time mira a facilitare i lavoratori nel far fronte ad attività familiari o personali durature. Tali opzioni includono il Part-time Orizzontale (orario giornaliero ridotto), Verticale (meno giornate lavorative a settimana) o un mix di entrambi. La conversione da full-time avviene previa domanda su portale HR e approvazione a garanzia dei correnti plafond aziendali per i casi normati. 
 
-## 9. Turnazioni e Reperibilità 
-Al personale in servizi nevralgici, nello specifico al comparto Information Technology, Operations Data Center, o Facility Management, si impone spesso la reperibilità per cause impellenti o di disservizio (c.d. stand-by aziendale, Incident Response). 
-La reperibilità garantisce all’Azienda l'immediata disponibilità del dipendente a rimettersi in opera entro 30 o 60 minuti da una eventuale chiamata. Questa prestazione è soggetta alla corresponsione di "Indennità di Reperibilità". Se la persona viene effettivamente richiamata in produzione, le ore lavorate da momento della risoluzione al downtime sono remunerate in via straordinaria o con indennità d'eccezione maggiorate e l'inizio del turno di base successivo è dilazionato fino allo smaltimento del riposo essenziale continuativo di 11 ore imposte dalla giurisprudenza europea.
-
-## 10. Sistemi di Rilevazione delle Presenze
-Tutti i dipendenti della Banca sono tenuti a registrare i movimenti di presenza (ingresso, uscita o marcature causali) tramite il software gestionale “People&Me” fruibile da laptop, applicativo o in alcune direzioni mediante Badge NFC e Terminale fisso ai varchi.
-È perentoriamente vietato omettere la marcatura: irregolarità, mancato timbro in pausa pranzo e la eventuale ed illecita registrazione dell'orario da parte di terzi (timbratura del badge a mezzo di colleghi o fiduciari) sono azioni contrarie al Codice Disciplinare della Banca, suscettibili d'immediati addebiti sanzionatori fino ad arrivare, alle massime infrazioni, al licenziamento per giusta causa o dolo. Anomalie informatiche devono altresì essere giustificate retroattivamente col sistema del Portale ed essere regolarizzate a cura diretta del manager al momento della loro individuazione in pre-chiusura dei cedolini paga.
+## 9. Registrazione delle Presenze
+Ogni dipendente ha l'obbligo di inserire le proprie timbrature tramite il portale informativo aziendale denominato "People&Me" (accessibile tramite PC, smartphone o badge fisico, se distribuito per policy di sede). La timbratura testimonia la presenza e le ore maturate in totale trasparenza; l'omissione della timbratura e le forzature illecite o effettuate per conto di terzi sono severamente proibite dall'Azienda e passibili di richiamo disciplinare.

@@ -1,45 +1,33 @@
-# Smart Working e Lavoro Agile: Regolamento Aziendale
+# Smart Working (Lavoro Agile)
 
-## 1. Introduzione e Obiettivi del Lavoro Agile
-La nostra Banca considera lo **Smart Working (Lavoro Agile)** uno strumento cardine per promuovere l'evoluzione dei modelli organizzativi basati su un forte legame intercorrente tra la fiducia nel collaboratore e la responsabilità al risultato (c.d. Trust and Accountability). 
-Gli obiettivi fondanti si diramano su tre aree chiave: il miglioramento tangibile del benessere, l’innalzamento del **Work-Life Balance** dei dipendenti, il forte impatto su metriche aziendali relative agli spazi operativi (riduzione dei costi energetici e minor inquinamento sui mezzi) che determinano i fondamenti delle nuove direttive su impronta globale e responsabilità ESG, cui la banca aderisce dal 2020 ed il recente piano d’impresa ne fissa consolidata validità in implementazione tecnologica costante.  
+## Cos'è lo Smart Working
 
-## 2. Riferimenti Normativi e Accordo Individuale
-Lo svolgimento dell’attività in Smart Working è condizionato all’attuazione di specifiche discipline previste alla **Legge 81/2017** di Stato, alla Contrattazione Collettiva Aziendale, per finire al CCNL ove recepite da poco ed infine l'inevitabile ed unica sorgente per accedere che chiamasi **Accordo Individuale al Lavoro Agile**.
-Detto Accordo, di natura volontaria e reversibile per ambo entità e soggetti in ogni suo periodo da rinnovi e recesso preventivato, ha valenza annuale o a discrezione, viene stipulato formalmente accedendo a moduli su firma digitale Intranet della Banca tra impiegato ed il vertice dativo o Risorse Umane a mandato; descrivendo dettagli ed attestazioni non modificabili se non dal recesso formale.    
+Lo Smart Working, chiamato per legge "Lavoro Agile", è la possibilità di svolgere la propria attività lavorativa da un luogo diverso dall'ufficio, di solito da casa. L'azienda ha adottato questo strumento per migliorare il benessere dei dipendenti, ridurre i tempi di spostamento e favorire un migliore equilibrio tra vita privata e lavoro.
 
-## 3. Requisiti e Modalità di Accesso
-Possono in prima istanza usufruire dello statuto i prestatori professionali ed amministrativi a tempo indeterminato o determinato in base alle limitazioni d'ufficio ad essi poste se non conformi all'estrinsecarsi delle pratiche gestite. Non è consentibile questa figura o modalità per chi materialmente movimenta fondi-valori od eroga prettamente contratti fiduciari ed ispezione frontale con clientela (la c.d. "Rete di Front Line Commerciali - Operatori Casse"). I requisiti e pianificazione fissano **il limite consentito nelle centrali Aziendali fino ad un tetto normativo di 10 giornate mensili** espresse con pro-quota al comparto d'interesse, soggette ad approvazioni su calendar manager prima di fine mensilità precedente e le giornate possono anche venir disattese per le cause eccezionali od incontri di business e di Area programmati ad urgenze imperative di sede. 
+## Chi può usufruirne
 
-## 4. Luogo della Prestazione e Requisiti di Sicurezza
-La scelta circa lo svolgimento e per attuare la giornata del patto Lavoro Agile deve riscontrare rigorose peculiarità per via dei regolamenti che legano i portatori dati di privacy al GDPR europeo.
-- Al lavoratore stesso spetta libertà e responsabilità per luoghi eletti "Idonei", di norma le case o i domicili del contratto su suolo italiano per vincoli giuridici delle assicurazioni, in ogni caso per cui siano presenti tutele idonee e non spazi pubblici promiscui (bar e centri di aggregazione, treni).
-- La connettività di collegamento ed i suoi costi derivanti per provider sono totalmente e strettamente in carico del dipendente in prestazione agile mentre sussiste totale divieto del maneggiare le carte d'ufficio e per portarli all'esterno (rischio leak dei log).    
+Lo Smart Working non è disponibile per tutti i ruoli. Chi lavora agli sportelli a contatto con il pubblico, ad esempio, deve necessariamente essere presente in filiale. Per tutti gli altri profili (dipendenti degli uffici centrali, specialisti, analisti, ecc.) è invece una possibilità concreta.
 
-## 5. Articolazione dell'Orario e Diritto alla Disconnessione
-Il ricorso al lavoro extra locali viene assimilato temporalmente sulle identiche ore dei fiduciari presenti per operare al proprio reparto nel desk. Non si matura straordinario o banca ore che non può derivare e richiedersi se in prestazioni agili o serali da terminali in L.Agile fuori le core time od eccedentarie del perimetro.
-Per garantire salvaguardia per mente e disagi all'always-on, sussiste a valenza sindacale il rigido e sacro **Diritto Alla Disconnessione**: è esclusa la tenuta in contatti obbligati ed al perimetro di reattività o risposta nei passaggi temporali e fasce 19:30 alle 07:30 da Lunedi sino a tutto fine del weekend Domenica compresi le festività godute o le proprie ore a ferie non permettendo azioni che inducano di conseguenza sanzione del comportamento od il disagio psicologico ai ritardi di consegna per compiti assegnati per vie email di direzioni.   
+Per attivarlo è necessario firmare un **accordo individuale** con le Risorse Umane. Questo accordo può essere revocato da entrambe le parti con un ragionevole preavviso.
 
-## 6. Strumentazione Tecnologica e Policy di Sicurezza (BYOD e Asset)
-La Banca doterà le proprie filiali ed uffici o in deroga lo Smart Worker di strumentazione personale aziendalizzata ad Asset fisso (Generalmente il PC Portatile/Laptop e se in dirigenza e rete lo smart-phone dati/voce con relative borse targate e chiuse con accessori da connettività per monitor ecc e le Dock Station di rete ove installabili).
-È perentorio ed imperativo la policy sul **"BYOD – Bring Your Own Device" che vieta in via inappellabile ed indiscutibile di utilizzare hardware non fornito ad esempio i tablet pad personali e smarthphone d’uso della casa.**
-Le connessioni necessitano di passaggi VPN cifranti dotati dei token OTP fisici (o digitali ad app) di rilascio Security ed approvati unicamente se il software (i firewall aziendali e SOC - Security Operation Center) reputano d'assoluta conformità al protocollo l'apparecchio connesso e tracciandone via GPS localizzazione all'attivo della sua rete o proxy filtrato o da chiavetta sim, e lo status dei log antivirus attivi di default a garanzia sulle intrusioni ransomware o phishing.
+## Quanti giorni al mese
 
-## 7. Diritti Sindacali, Welfare e Ticket Restaurant
-Essendo pari lavorativo ma remotato, allo smart working compete di ereditare integralmente norme collettive sindacali (Diritto di Riunione alle bacheche portatili HR, comunicazioni della intranet del lavoratore, le riunioni informative dei delegati mediante canali e room video a disposizione per l'iscritto medesimo al pari merito od ore con assemblea concessa in sede a colleghi in organici in sede). La dotazione ai Ticket e buone paste elettroniche, ed ai buoni maturazione da Welfare o premi incentivanti aziendali VAP ha e fa medesima totalità per parificazione.   
+Il dipendente può lavorare da remoto fino a un massimo di **10 giorni al mese**. I giorni vengono concordati con il proprio responsabile in base alle esigenze del team. In alcuni periodi, il manager può richiedere la presenza in ufficio per riunioni, eventi o esigenze operative specifiche.
 
-## 8. Formazione e Sicurezza sul Lavoro (D. Lgs 81/08)
-Per assolvere gli obblighi di Informazione previsti su sicurezza lavorativo D.lgs 81, viene redatto ogni inizio contrattuale o per rinnovo al patto Lavoro Agile un faldone di "Informativa su percorsi ai Rischi Lavoratori al Videoterminale su domiciliazione", erogato sui portali in modalità asincrona. I materiali formano l’istruzione ed a cura sulle sedute (utilizzo corretto ergonomie su laptop, la disposizione visiva alle finestre delle tastiere ed il prolungamento dell’utilizzo posture e visus non adatti che possono infortunare lo stato fisico e i muscoli articolari sul lungo regime, senza dimenticar cause accessorie e di prevenzione per i primi soccorsi, roghi elettrici).
+## Dove si può lavorare
 
-## 9. Comportamenti, Ispezioni e Monitoraggio della Produttività
-Al dipendente ricade di doversi mostrare responsabili ed il proprio rendimento di obbiettivi e qualitativo. I Line Manager hanno in sede al coordinamento o alla loro pianificazione le interazioni fisse ed il controllo all'impegno a cadenza fissata tramite cruscotti ad esempio il target o SLA di operato dei fascicoli smistati, le presenze meeting giornalieri di sincronia. È da ricordarsi alle normative dei contratti su dirititto alla privacy (Statuto dei Lavoratori L. 300) come non siano consentite prassi invadenti sui mezzi audiovisive o d’interferenza a tesserine di webcam aziendali per monitor diretti sulle condotte dipendenti (Remote Screen control per presenza mouse senza interazione od indagine occulta ecc). Le infrazioni gravi di connessione o reiterata indisponibilità nelle core hour porta in accertamento contestazioni scritte sulla prestazione contrattuale mancante.
+Il dipendente che lavora in Smart Working deve scegliere un luogo adatto: di solito la propria abitazione, o comunque uno spazio tranquillo, privato e in Italia. Non è consentito lavorare da luoghi pubblici affollati come bar, aeroporti o treni, dove le informazioni aziendali potrebbero essere esposte a rischi.
 
-## 10. Revoca o Recesso dall'Accordo Individuale
-Entrambe le contrattazioni possono avviare e fare richiesta su cessazione del contratto di agilità e ristabilendo con termini la figura tipica 100% presenziale al desk direzionali in sede prima contrattuale:
-- Tramite preavviso stabilito a preavvisarti per norma nei limiti prescritti (a giorni previsti tra es. 30 ai 90 d. ai contratti di soggetti alle fragilità e disabilità mediche in corso d'opera attestata o congiunte per l'invalidità e caregiving conclamato su figlioletti affetti o minori) e giustificandolo per revanscismo strategico (cessato rischio o mutate urgenze) o delocalizzazioni degli impianti a variare posizionamenti logistici sedi/aree per impatti business o il dolo sulla malversazione ed adempimento dell'accordo del soggetto.  
+## Strumenti e connessione
 
-## 11. Infortuni sul Lavoro e Malattie Professionali nel Lavoro Agile
-Esiste la estesa copertura tutelati all’Infortunio Inail "In Itinere" – per tutti i percorsi dalla sede idonea a lavoro e sui faldoni medici come se all’interno dei nostri confini del perimetro e della logistica Aziendali in conformità delle denunce ed a certificato che comprovino un nesso della causalità diretta dal compito affidato o postazioni. Anche sul percoso da bar limitrofi ad uffici domotici ai percorsi d'accesso si considerano medesime estensioni d'assicurazione aziendali standard o polizza previdenzialista del personale ma a vincolo che esso risiedesse tra perimetri sicuri autorizzati nell'informativa ai protocolli e non all'estero es in casi vacanzieri con il laptop (c.d. "South Working" o "Holiday working" da mete lontane non tracciate o turistiche).  
+Per lavorare da remoto si devono usare **esclusivamente i dispositivi aziendali** (laptop, telefono, ecc.). Utilizzare il proprio computer personale per accedere ai sistemi della banca non è consentito per ragioni di sicurezza informatica. La connessione avviene sempre tramite una rete protetta (VPN) configurata dall'Help Desk aziendale.
 
-## 12. Conclusioni e Monitoraggio degli Obiettivi Sostenibili (ESG)
-Alla stesura dei futuri report dell’intero CDA bancario ad Azionisti, lo smart Working ed accordi in tale dimensione sono posti in primato alle finalità ad "Efficienza Sostenibile Sociale". Un log semestrale raccoglierà la densità anonimizzata ad accessi da ingressi uffici od HQ ai badge monitorando per conversione equivalente quanta CO2 o traffico sia ridotta la emissione sull’aria al non dover preordinare viaggi in inquinanti macchinario / bus, non consumando calore/luce in surplus direzionale e riassegnando l’energia al polo produttività, e facendo le nostre persone testimonianze reali contro mutazioni e crisi ed offrendo supporto dei neo padri donne madri in agevolezza di clima sereno domestico nei difficil ed impattati distretti abitativi ed economici del perimetro in cui vive il Paese limitrofo territoriale (Sviluppo CSR).
+## Orari e diritto alla disconnessione
+
+Anche in Smart Working il dipendente rispetta le stesse fasce orarie dell'ufficio, incluse le core hours. Al termine dell'orario di lavoro, il dipendente ha il **diritto alla disconnessione**: non è tenuto a rispondere a email o chiamate di lavoro al di fuori dell'orario previsto, nei weekend o durante i giorni di ferie.
+
+Il buono pasto viene erogato normalmente anche nelle giornate lavorate da casa.
+
+## Salute e sicurezza a casa
+
+La legge sulla sicurezza sul lavoro (D.Lgs. 81/2008) si applica anche quando si lavora da casa. Il dipendente è tenuto a lavorare in una postazione ergonomicamente adeguata ed è coperto dall'assicurazione INAIL anche in caso di infortuni avvenuti durante l'orario di lavoro nel proprio domicilio.

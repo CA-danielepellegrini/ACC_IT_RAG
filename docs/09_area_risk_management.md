@@ -1,28 +1,41 @@
-# Area Risk Management e Compliance: Tutelare la Sicurezza Bancaria
+# Area Risk Management e Compliance
 
-Benvenuto a bordo da parte dell'**Area dei Controlli Interni**. Se sei al tuo primo vero impiego bancario e magari provieni da un background non strettamente legale o da ispettore, parole come *Compliance*, *Risk Management*, *AML*, o *Audit* potrebbero suonarti come termini per incutere timore agli impiegati disordinati. Niente di più sbagliato! 
-Questa dipartimento ha uno scopo vitale: noi siamo i "Guardiani del tempio". Se l'Area Commerciale ha il compito di generare incassi correndo veloce, noi siamo i freni ad altissima prestazione e la cintura di sicurezza che permette all'auto-banca di viaggiare ad alta velocità senza schiantarsi e senza mai perdere il bene più prezioso al mondo: **la Fiducia del Cliente e del Mercato**.
+## Perché esistono i controlli interni
 
-## 1. Il Concetto delle "Linee di Difesa"
-Per capire chi fa cosa nei controlli e per non confondere l'Audit con il Risk, usiamo a livello globale bancario il Modello delle "Tre Linee di Difesa". Immagina un castello:
-1. **La Prima Linea (La Rete e Front-office):** Sono i dipendenti delle filiali o dell'IT operativo. Ogni volta che firmi un pezzo di carta per un cliente, che decidi l'idoneità a un prestito o scrivi un pezzo di codice IT, sei tu per primo a dover accorgerti dell'errore (o truffa o rischio) usando al meglio il buon senso e seguendo alla lettera i manuali procedurali di sportello ed adeguatezza.
-2. **La Seconda Linea (Risk Management & Compliance):** Siamo noi! Siamo fuori dal campo di gioco a delineare il perimetro di sicurezza delle "regole per non franare sul lungo termine". Vigiliamo e forniamo indirizzo strategico per pre-calcolare i tetti di perdite consentite, testando ex. post le procedure in prima trincea. Creiamo la bussola e pre-valutiamo i rischi di mercato e le sanzioni del D.Lgs. 231 (reati alle corporazioni) ed antiriciclaggio. Nessun di noi farà sconti od a pressioni al profitto o su budget dei "capi vendita" o all AD. Noi rispondiamo alle linee in vertici massimi non asserviti.
-3. **La Terza Linea (Internal Audit / Ispettorato Centrale):** Agiscono spesso sotto mandato esclusivo dell'eccellenza al Consiglio d'Amministrazione (Cda). Sono gli ispettori indipendenti che vagliano tutto, dall'AD fino all'ultima filiale nel paesino montano. Valutano in maniera distaccata ("third eye") che i piani, i controlli prima linea al retail o le direttive fatte in SECONDA LINEA (da noi Compliance/Risk!) siano perfette. Ed esigono al varco azioni risolutrice ai "findings" – o i rilievi a punti deboli riscontrato o per manomissione o il dolo fraudolento al dipendente stesso! E chiuderanno il fascicolarmente coi richiami HR disciplinare!
+Le banche gestiscono i risparmi e i debiti di milioni di persone. Per questo motivo sono soggette a regole molto rigide, imposte dalla Banca d'Italia e dalle autorità europee (BCE, EBA). L'Area dei Controlli Interni ha il compito di garantire che la banca operi in modo corretto, che i rischi siano tenuti sotto controllo e che vengano rispettate tutte le normative vigenti.
 
-## 2. Risk Management (Il CRO - Chief Risk Officer e la gestione de Rischi)
-In Banca tutto porta a maturare pericoli o "Rischi". Un ingegnere valuta un ponte per quanto "Pesa ad evento al terremoto": il Risk Manager bancario valuta quanto la Banca assorbe le oscillazioni senza dover chiudere la cler (bancarotta dei Default fallimentari e crollo di azioni di capitali ad impatti di sistema macro, cioè le grosse bolle mondiali 2008 od crolli bancari 2023 di SVB alle americane). 
-I macro pilastri del CRO sono:
-- **Rischio di Credito:** Mette dei semafori al dipartimento Crediti e Fidi. Ad esempio: "Siamo esposti per il 45% del nostro capitale verso le società di Acciaierie che sono in forte crisi, abbassiamo o stoppiamo per quest'anno l'erogazione verso il metallurgico o chiederemo tripla e gigantesca per garanzia dei mutui prima cassa o pegno d'oro a terzi garanti!". Previene che centinaia di debitori possano improvvisamente in defaultare l’esposizione al buco miliardario ("Crediti e Debitori Deteriorato ad NPE - Non Performig Exposed O l Npl!").
-- **Rischio Operativo (e ICT Risk / Cyber ed ERM):** Valuta al verificarsi del danno economico i famigerati disastri dell'attività aziendali. Cioé, non i colpi dei prestiti ai clienti cattivi, ma i danni diretti su es le inondazioni o fiamme al Data Center Principale che azzera un tracciato record IT (Rischio continuità d'impresa Business Continuity/Disaster). Analizza l'evento "furto rapina" del contante di cavoù. Gli svuotamenti o manomissioni dell'attizzato hacker ai cyber conto-correnti frodando sui Token dell'App ai danni, o l’errore operativo allo sportello allo zero-digitato in bonifici scappati a estero irrecuperabili per cifre inaudite (Fattori causati da error uomino a fallaci ai macchinari o sistemi a procedure mancante!). 
+Questa area non genera ricavi diretti, ma protegge l'azienda da sanzioni, perdite finanziarie e danni reputazionali.
 
-## 3. Compliance: Che cos'è e perché deve approvare i prodotti
-Compliance significa "Conformità". Un dipartimento Compliance ha un duplice ruolo delicatissimo ai tavoli normativi per preservarla "dalle multe enormi ed onta alla diffamatorietà Reputazionale" delle authority come (Banca De Italia / la Consob sulle Borse e Trasparenze od un Antitrust per Europa all ESMA ad i Garante / Privacy - GDPR!!). Onde per cui per un nostro errore grave e in buona parte al colposo non sfiliamo nelle prime Pagine ai Telegionarli di cronache Nere ("Scandalo Risparmi Truffa / Bancario!!"). 
-- **La Difesa del Risparmiatore (Il concetto MiFID II):** La Banca deve vendere "polizze assicurative e fondi mutuo d’investimento ed azioni in borse" . Il Compliance vieta espressamento le trappole agli artifizi documentari a moduli piccoli e sfalsati! Assicura con perimetri i dettami alle trasparenze (se è obbligatorio dare mille moduli esplicativi stampati al signore vecchietto per l'investimento ai suoi risparmietti... loro tracciano i processi che impedisce tecicamente all impiegatuccio di concluderle firme col p.c a sistema al bancone se le opzioni di Questionari attitudinale ed a suo limite Profilazione al rischio lo esponga in rosso ad "alto pericolo default finanziario per suo conto") !! . Pre-Valutano pure spot Pubblicitari "Niente parole come <<Il fondo a zero perdite garantito 100%>> nei cartelloni o TV ai bus. Nessun falso idillio all utente! Il rischio sempre vi esiste...ed occorre esser limpidi o ci Multano o Sanzionano pesantemente a bloccarci appalti o chiusure prodotti a scaffale!" e loro in preventivo danno "VISTO VERDE Di COMPLAIANZA e l'approvazioni ad avvii".
+## Il modello delle Tre Linee di Difesa
 
-## 4. Antiriciclaggio e AML (Anti-Money Laundering) ed il fatidico K.Y.C
-Altro reparto cardine all’ispettorato o sdoppiato al Riporto Diretto del CDA alle Autorità Investigative "Le c.d. GDF i Monopoli o la U.I.F Finanza su Bankit". Le banche per propria natura, offrono sponda pulita ed ingresso per spostamenti o nascondimenti al tesoro dei malavitosi, Mafie per traffici o finanziare il Terrorismi "L'Aml - Cft Counter Financing Terrorism ". Non esiste banca od ufficio a filiali esentato o a dipendenti base all'Antimafia.
-- **La KYC - "Know Your Customer" (Conosci il Tuo Cliente):** Essendo tu all'ingresso neo assuntello è bene lo sappia a meme. Ad ogni e qualsiasi conto che aprirai od un prelievo altissimo per i 12.000€ alle tasche in borsoni "Cash di carta", o un transazione in Estero verso un isolotto dei Caraibi devi porti ed applicare K.y.C : "Chi è il mio Uomo o l Intestatario / O L Esecutore o Il Beneficiario Economico al Ristoro? Da chi origina per bonifico od in bonifico le pezze ai fondi, o l operatività ne adempiono e ne cozza sui logici profili al suo contratto all’intervista "es. sono uno stipendiato di metalmeccancia ma muovo ogni mese o verso le quote ingenti che un operaio normale ne farebbe 15 anni ai risparmi ai conti...". Se su dubbie all'anomalie al tuo sportello per mancati a controlli...  L'antiriciclaggio o AML centrale dirime la questione sospettata.
+La banca gestisce i rischi attraverso tre livelli distinti:
 
-## 5. Il Whistleblowing, Il Modello 231 o la Sicurezza
-Per te è l’inizio al percorso ed uno sbandamento ai carichi ti incuterà lo sconforto. Noi Control Area (o Risk ed MGT o le Audit ed Aml o compliances) spingiamo forte sui manuale aziendale, i portali per codici etici ed ai training d'accademy HR mensili. Qualora per errore i preposti ad ufficio facessino forti pressioni fraudolente od illegittime per sblocchi irregolari a "spalmar per falsi prestiti tizi fantasma al buggiare o per compiere azioni al danno Banca e leggi statuarie": si usa il Portale Segreto.
-- **WhistleBlowing (La denuncia all’illeciti o irregolari per tutele ed a garante dell'Anonimato ai ritorsioni) ed l Org. ODV 231**. Vi protegge al divieto a dismissioni. Segnalaci il grave malfunzionamenti procedurali od etico se hai prove e per un'inchiesta. Proteggere la reputazionale del Tuo posto / datore al Lavoro, previene il Crack della Nazione, ove il denaro al centro a fiducia del popoli a sviluppo, se manca s'infrangeranno tutti nostri salari... Non abbaiare ai lupi ma proteggi il recinto col Nostro Dipartimento!. Un Forte In bocca o Lupo e d'occhio attento al lavoro!
+1. **Prima Linea (chi opera ogni giorno):** ogni dipendente, nel proprio ruolo, è il primo responsabile del rispetto delle regole. Un addetto allo sportello che verifica correttamente i documenti di un cliente, o uno sviluppatore che segue i processi di sicurezza, sta contribuendo alla prima linea di difesa.
+
+2. **Seconda Linea (Risk Management e Compliance):** sono le funzioni specializzate che definiscono le regole, monitorano i rischi e verificano che le procedure vengano seguite. Operano in modo indipendente dalle aree commerciali.
+
+3. **Terza Linea (Internal Audit):** è un ufficio indipendente che controlla l'intera organizzazione — incluse la prima e la seconda linea — e riferisce direttamente al CDA. Conduce verifiche periodiche e segnala eventuali anomalie.
+
+## Risk Management: gestire i rischi
+
+Il **Chief Risk Officer (CRO)** guida la funzione di Risk Management, che si occupa di identificare, misurare e controllare i principali rischi a cui è esposta la banca:
+
+- **Rischio di credito:** il rischio che un cliente non riesca a restituire un prestito. Per limitarlo, vengono fissati dei limiti massimi di esposizione per settore, tipo di cliente e area geografica.
+- **Rischio operativo:** il rischio di perdite causate da errori nei processi, guasti informatici, frodi o eventi esterni (come incendi o attacchi hacker).
+- **Rischio di mercato e di liquidità:** il rischio che variazioni nei tassi di interesse, nelle valute o nei mercati finanziari causino perdite al bilancio della banca.
+
+## Compliance: rispettare le regole
+
+La **Compliance** è la funzione che garantisce che la banca operi nel rispetto delle leggi e dei regolamenti. Prima del lancio di un nuovo prodotto o di una campagna pubblicitaria, la Compliance verifica che tutto sia corretto e trasparente per i clienti.
+
+Una delle aree più importanti riguarda la tutela del risparmio: le norme **MiFID II**, ad esempio, obbligano la banca a proporre ai clienti solo prodotti adeguati al loro profilo di rischio e ai loro obiettivi finanziari.
+
+## Antiriciclaggio (AML)
+
+La banca è tenuta per legge a verificare l'identità dei clienti e l'origine dei fondi che transitano sui conti (procedura chiamata **KYC – Know Your Customer**). Questo serve a impedire che la banca venga usata per riciclare denaro proveniente da attività illecite o per finanziare il terrorismo.
+
+Quando un dipendente rileva un'operazione sospetta — ad esempio un versamento in contanti di grandi somme senza una giustificazione plausibile — è obbligato per legge a segnalarla ai responsabili dell'Antiriciclaggio, che valuteranno se inviarla all'Unità di Informazione Finanziaria (UIF).
+
+## Come segnalare comportamenti scorretti (Whistleblowing)
+
+Se un dipendente viene a conoscenza di comportamenti illeciti o irregolari all'interno dell'azienda, può segnalarli in modo anonimo attraverso il **Portale Whistleblowing**, accessibile dalla Intranet. La segnalazione è protetta: il dipendente non può subire ritorsioni o conseguenze negative per aver segnalato in buona fede una violazione.

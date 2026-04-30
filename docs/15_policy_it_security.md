@@ -1,31 +1,48 @@
-# Policy - IT Security e Utilizzo dei Dispositivi Aziendali
+# Sicurezza Informatica e Utilizzo dei Dispositivi Aziendali
 
-Il mondo moderno è mosso per il novanta per cento dai soli Dati Informatici, e meno dal frusciante o metallico denaro e dalle banconote chiuse a chiave nel caveau del seminterrato. La Nostra Banca (così come impone ogni ente finanziario a livello globale europeo BCE e GDPR per le authority della difesa sulla Privacy) è custode in via non solo legale ma specialmente intellettuale del benestare delle nostre milionate d'utenze e correntisti di aziende ecc! Un "Ransomware / Cryptolocker" (ovvero il malevolo virus d'attacco in cui gli Hacking ostili di nazioni rivali infettano per crittografarne ai fini dell'estorsioni a bitcoin la rete server spegnendo tutto e minacciando cancellatura de dati bancario se si nega ai riscatti economici!!!) non origina per la fatalità degli Dei o del server mal funzionante. Origina dal fatale errore del solo dipendente sbadato (magari dal neo assunto in reparto distratto) . E l IT/ security sanziana pesantame fino all'allontament! Questa Policy inibiesc! Leggiala con terrore sano m a molta attenzione.  
+## Perché la sicurezza informatica è importante in banca
 
-## 1. Asset e Strumenti Affidati: Il Computer e Lo Smartphone (Uso Esclusivo!)
-Se vieni affidato all'ingesso da parte del Service Desk o all Help Desk Asset con Un Laptop, Desktop Terminal a filale o Mobile device/tabletin aziendale, questi costituiscono Strumenti Ad "USO ESCLUSIVAMENTE AZIENDALE O Di LAVORIE"!!: 
-- **Nessuna Promiscuità:** È perentoriamente vietato un impiego e "farci fare la navigazione sulle email private della g-maiili" / Navigar da un browser sui siti dello sport di scommesssa  e lo streaming ai film nei torrent di download  ai siti d'inganno e pericolo e sui casinò!!. 
-- Non devi prestare MAI E IN CASI al partner le tue credenziali d'office del laptpo per redigere una la documentazion per suo compito universitari in a casa la sera . 
-- Tutti le connettivit son proxy, un sistema SOC e Log inibitsce traccianti siti bloccando in firewall. Raggirare codesti limitin di blocco tramite  le vpn private estent o usb o i futil per il device causa licenziamento per il dolo!.
-- Le chiavi o l app e le Memorie di Archiviazi (USB Drivere / HD ESTERNI d i e personli "La pennetta usab e di casa") .E INIBITA da le polcies. .Le port USB sono in blococ di network x precludire scaric dati "Al per le fug di dati Exfiltration!" O un per non introduttion in malware al baco !! Non inseril MAI! o blocciheril e farai d a un allarme!!  
+Le banche sono tra i bersagli più frequenti degli attacchi informatici. Gli hacker cercano di accedere ai sistemi per rubare denaro, sottrarre dati dei clienti o bloccare i servizi con virus (come i ransomware, che criptano i file e chiedono un riscatto per sbloccarli). La gran parte di questi attacchi ha successo non per sofisticatezza tecnica, ma perché un dipendente ha commesso un errore: ha cliccato su un link sbagliato, ha usato una password debole o ha collegato un dispositivo non sicuro.
 
-## 2. Le Chiavi ed Account: Password , OTP, Token 
-Il tuo Profil, composto della famosa utenza "U/ o w la Matriicola " es u12356 e la P.W , incarna il Tuo AlterEGO Giuridico in per azineda in Intranet aziendali "Activ directry ". Tutte li le azione che da e farti dai browser su click "autorizz bnofico, apro cartelle privacy o ed accedo in server" son "Logs " tracciando ti!
-- **Condivisi Password/ Divieto "Il Cugino o Amico" !:** La passion "Ti doc la passwrod per il login , fai te la pratich perche son e scendi per cafè... " E UN ATTO DOLOSO . Se ad il colleg e un po arrabbiat le fa disastr ai sistemi te lo imputanoin colpe!!
-- **Costituzione Forti della PW:** Hai 60 giorin e dopo l azineda t' in ibisce in un obblio al rinnovo! Costruisci in forte crittog " +di d 12 a caratt e per d mist , maicuscoline speciali !#% e a no a scer n de nome gatto data nascia O TIAmo etc!!.  No e mai PostIt !! a diettra n il monitor ai spalli d ai del pubblico clienti !! Us un passowr manager e se ad a disposiz HR d applic!!
+Per questo ogni dipendente ha un ruolo fondamentale nella protezione dei sistemi aziendali.
 
-## 3. Policy sula Posta Elettronica (@banca.it) e L’incubo Phishing 
-La posta di e/o mail è il e di maggior mezzo e vulnerabilità: Le e-mail faldoni d' aziend (Il coseddett a Tuh in Box d Outlooks o simila) serv per comunciazione o inter e ester formal .  Non sottoscriver o mandr CV , o regitrati in shop onlines (A e compr d nike etc) e o forumb / in chat od usre d listi l e mail a @banca in.it perche attierai mille spam!!.  
-Ma pe ggi: il **Phishing Email o le finti Spoofign**!!. Ad una o gornio puoti  arrivae e d email urgentsi e c on logos dell CEO a : "Urgente per l'acquisit aziendale, apir immediati sto allrgat XlS Fatture .zip ed insert le password!!" o "Ufficio sicureza, account blloccatt cliccca il LINK!". Falsissimo!! 
-- Ness d I.t ti chiederai via mail il rinnovo  pw, n la banca i in link non a tracciabiler ,nè ad urgenezi a fatture extra se non con codici su a procedu appaltata. Alllegat Zip o e in .exe (Le eseuibil! ) ne e o PDF un sospet e con macro vanno in allarm. "PENSA PRIM O D AL CLICK!!"
-- Non a fare Forward sulle email , a o sul tasto a destri a "Sospetta di Spam phishing report tasto "! e l'It securittys l'analizerà asssitend !. Un clcik sbagliatin puo cripitare in c aso 50000mila documenti sul nas /server d condivision e facend danni pazzschi aziendela! Non esitr in dubbie l d un consult per il serviv ed IThel desk telefon!!! .   
+## I dispositivi aziendali: come si usano
 
-## 4. Work in Remote (Lavori ai Smart_working e Wifi Esterno
-Uscien per di uffic, port i con s e il laptop.  Il risho i fisisco d Smarimenti per i in Furto d sul e tram : "Se a ruban l'a maccchin e spacccan ill vetro / non lasc air l pportatel n nei e di veicol e incodudtsod ne d sul bar in bagni !"   Al i di e se  sotttraido l un disposte,  a i i avvisat subitl il C.e SO per un bloccatir d l o in rimet i dei in data base !! Si bloccan per remot!. 
-In conennetivà  e un divieto assoti il loggin ad internet pubblci e in  a WIfIi freen / od " a aperti negli aereo / Hotel / bar", quells reti sonor a de a Sniffings ed i "Mani ind e middeli" d e ad attechi ! Si u a sa al L hotposts ai per sul cellul mobile azinedo e a aziensdale in SIMs protetet / o per teetheringe (le VPNs) aznedali !. Mai n  di bypassarle ! 
+Il computer portatile, il telefono e gli altri strumenti tecnologici forniti dall'azienda sono messi a disposizione del dipendente esclusivamente per svolgere il lavoro. Non possono essere usati per:
+- Navigare su siti non lavorativi in modo continuativo (giochi, streaming, scommesse, ecc.)
+- Scaricare software o applicazioni non autorizzate
+- Essere prestati a familiari o amici, anche solo per un utilizzo occasionale
 
-## 5. Shadow It e Servizio su in cloud Terzi.
-Si h a una pesenta d file 2GBS e per fregar "l outllook ch a max d inblooca al l 20 MEga!":  Il Neo Assut pensa "e vabben, a ma lo s metot s u il a WEEtarnfer  odi su dropppobxo! ! o un G i drVIVE!! " . "S H aD oww in ITIS ".!! "L aziendi te los e viet atassitivamenta!!" E se s usi softewarei all i ester/n n pre appprovti s al IT  , l file c i ed a escon o ne fuoriescs dal periometr azinedall d Sicureiza ed l a Banca va multat p r a fughis a d datey D' A Urtorhytiy in garante ed a all GDPR Europeu!. 
-Usa il d tuois ed internistrument, Sshrepoint or /a OneDrives O I d Onde di banc e /e o p a t trasngers aziendas autorizzate e ai portai !! Per nessn ragguioni di d usa I.a ed (Le ed a le a genertvi  es open ctha gpts ) non e l intri d ai dati banc perche i l AI stornerebbe l i codci / le info dei tuo client a le per imapari un llmm pubbicly.! !!   
-Nel a sicurize e la a prudenza tu seie n il Migliores de in Firiwalls di aziindla! Non abbsssa u l n mai l allart!!.  
-Grazie e buon n per Lavoroe ! in a Bancnna!!
+Il dipendente non deve collegare al computer aziendale chiavette USB, hard disk esterni o altri dispositivi di archiviazione personali. Le porte USB possono essere bloccate a livello informatico proprio per evitare questo rischio.
+
+## Le password: regole fondamentali
+
+La password di accesso ai sistemi aziendali è strettamente personale. Il dipendente non deve mai condividerla con nessuno, nemmeno con un collega o un responsabile. Deve inoltre evitare di scriverla su foglietti vicino al computer.
+
+Le password devono rispettare alcuni requisiti di sicurezza:
+- Lunghezza minima di 12 caratteri
+- Presenza di lettere maiuscole, minuscole, numeri e simboli
+- Nessun riferimento a dati personali facilmente indovinabili (nome, data di nascita, ecc.)
+
+Il sistema impone il cambio periodico della password. Seguire questa indicazione è obbligatorio.
+
+## Attenzione alle email truffa (Phishing)
+
+Il **phishing** è una delle tecniche di attacco più diffuse. Consiste nell'inviare email false che sembrano provenire da fonti attendibili (la banca stessa, un fornitore, l'ufficio IT) per indurre il destinatario a cliccare su un link o ad aprire un allegato malevolo.
+
+Alcune indicazioni per riconoscerle:
+- L'email crea un senso di urgenza ("Il tuo account sarà bloccato entro 24 ore")
+- Contiene link su cui cliccare o allegati da aprire immediatamente
+- L'indirizzo del mittente è leggermente diverso da quello reale (es. `helpdesk@banca-it.com` invece di `helpdesk@banca.it`)
+
+Se il dipendente riceve un'email sospetta, **non deve cliccare su nulla** e deve segnalarla immediatamente all'ufficio IT attraverso il portale di segnalazione interno. L'IT non chiederà mai la password via email.
+
+## Lavorare fuori ufficio in sicurezza
+
+Quando il dipendente lavora in Smart Working o in trasferta, deve fare attenzione alla connessione internet che usa. Le reti Wi-Fi pubbliche (aeroporti, bar, hotel) non sono sicure e non devono essere usate per accedere ai sistemi aziendali. La connessione deve avvenire sempre tramite la **rete VPN aziendale**, che cifra il traffico e protegge i dati.
+
+## Nessun strumento non autorizzato (Shadow IT)
+
+Può capitare di voler usare strumenti digitali non aziendali per lavorare più velocemente: servizi di file sharing gratuiti come WeTransfer o Dropbox, versioni gratuite di app per l'IA, email personali per inviare documenti di lavoro. Questo comportamento — chiamato **Shadow IT** — è vietato perché espone i dati aziendali a sistemi non controllati dalla banca e non conformi alle normative sulla privacy.
+
+Per condividere file di grandi dimensioni o collaborare su documenti, il dipendente deve usare solo gli strumenti approvati dall'azienda (come SharePoint o le piattaforme di collaborazione interne).

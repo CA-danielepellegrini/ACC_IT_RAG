@@ -1,30 +1,31 @@
-# Area Finanza e Tesoreria (CFO Office): Controllo e Capitale
+# Area Finanza e Amministrazione (CFO)
 
-Ben arrivato! Se sei agli inizi della tua carriera professionale e magari non mastichi tutti i giorni di bilanci, spread e prestiti interbancari, la Direzione Finanza (guidata dal CFO - Chief Financial Officer) potrebbe sembrarti un dipartimento oscuro fatto solo di nebbia, modelli in Excel indecifrabili, odori di caffè stantio e terminali borsistici con i tipici mercati crollanti in WallStreet. Assolutamente non è così (o meglio... a parte i tabelloni e i grafici rossi e verdi che sono fantastici). 
+## Il ruolo dell'area
 
-L’Ufficio del CFO o "Area Finance" è il vertice analitico-amministrativo più importante: mentre la Rete Commerciale porta i soldi dai clienti in Banca e fa i prestiti, la nostra Area è il serbatoio idrico e la torre di controllo di quei flussi di denaro. Decidiamo quanto è il costo e la redditività di quei soldi, redigiamo la burocrazia obbligatoria che descrive lo stato fecondo e patrimoniale (i Bilanci da firmare dal CDA) e giochiamo in prima persona con miliardi sui mercati della finanza e presso nientemeno che il colosso sovrano o BCE.  
+L'Area Finanza e Amministrazione, guidata dal **Chief Financial Officer (CFO)**, si occupa di tenere sotto controllo i conti dell'intera azienda. Non si tratta di vendere prodotti ai clienti, ma di garantire che la banca abbia sempre le risorse necessarie per operare, che il bilancio sia corretto e che le decisioni strategiche siano prese con una visione chiara dei numeri.
 
-## 1. Tesoreria (Treasury) & Gestione della Liquidità
-Qualsiasi banca (enorme o neonata) corre sempre un grosso pericolo strisciante e velocissimo per i mercati: il non "possedere i soldi stampati in taschina pronti all'istante dell'Esigibile". Questo si chiama *Rischio di Liquidità*.
-- **A cosa servono i Tesorieri:** Noi gestiamo i soldi liquidi (Cassa Centrale/Cash pooling), i "pronti all'uso corrente" su un tetto settimanale e giornaliere ad orario. Mettiamo caso che un grosso ed imponente fondo pensionati cliente chieda di rivoler prelevare od in trasferimenti su estero un suo deposito pari a svariati centinaia a milioni in conti...  Se la banca in quell'intervallo ha girato gran scorta od investiti a prestiti casa per anni di maturità incassi non si ha sufficiente scorte di fondi cash sul fondo all istante. O come una catastrofica (Le Banck/Bank Run la corsa ad panico svedese e prelievi per coda sportelli alle folle terrorizzata pre crollò o fallimento al tg ed alle dicerie falsate all'insolvibilità).
-- E pertanto le sedi Desk ed i trader d'Ufficio Tesorerie cosa agiscono ad arginarne e trovare "Rubinetti cash urgenti": corrono o chiamo letterali stanze broker di colleghi alle banche Terze Mondiali. Fanno scambi (I prestiti "Interbank") su "Pretami tot milione in overnight: doman te lo rendo all interesse (Euribors) in 24 h! Oppur bussa al prestatore ad ultime Istanze, La Banca Centrale Europea (B.c.e)". Mantenere questi equilibri è compito del Tesoriere di Finanza.
+## La Tesoreria: gestire la liquidità
 
-## 2. Asset & Liability Management (L'A.L.M.) e il Capitale
-Spesso accorpato assieme al Tesoriere, L’A.L.M. è il meccanicolo ed il termostato per gli sprechi interni: fa combaciare la passività e le attivitá ad un bilanci o tra i buchi ed i scollamenti temporale del Tasso di interesse delle robe nostre o cliente alle duration asimmetrico:
-- **Esempio:** Una succursale filiali erogala il mutuo-casa ad un Tasso Fisso e lungo decenni per il 2% che la cassa nostra sborsa. Se a mercato sui depositi libretti (L'approvigionamento della Passività debitoria che ci permette fieno al polmone e cassa per prestare) dobbiamo d'improvvisa per colpa ad inflazione a rendergliela rialzi il riconoscimento pagandole in interessi al correntisti al 3% ed a breve... Noi perdiamo ogni istante che matura o va sui tassi un misero a scollamento -1 % dal debito!
-Il Capo ALM per compensare l'ammacco od arginar coperture:  usa il gioco dei Derivati a coperture (L'Hedge agli swap a tasso fisso) riequilibrandoci alle c.d. Stanze Borsistiche ed annullando asimmetriele ad abominevoli ed eventuali emoraggie di spread di bilanci ai trimestrali e l "Capitale o patrimonizzante" il fieno a riserve per stabilità! 
+Ogni giorno la banca deve essere in grado di far fronte a tutte le richieste di pagamento e prelievo dei clienti. La **Tesoreria** si occupa di garantire che ci sia sempre sufficiente liquidità disponibile.
 
-## 3. Gestione di Portafoglio di Proprietà (Proprietary Trading)
-Ti domanderai... i dipendenti dicono sempre che offrono al cliente "Il titolo italiano i bot o ad opzioni le borse mondiali fondi al tecnologico... " Ma alla Banca (Tua datore o SRL /spa) non investirà anche sui guadagni propri del suo enorme portafolgi del Capitale libero e tesoretti e bilancio per far la pancia di soldi oltre fare il compimento mutuo per casa? Assoluto SI!.  
-L'area Proprietary desk: ha operatori certificata sui circuiti chiusi internazionali (es Bloomberg Terminal le famose multi schermate di Borsa d'uffici vetrati ad alte urla con schiamazzo ai telefoni o compravendito in click e log in millisecondo bot) che usano denari esatti apparteneneti per comproprietà Società bancarie ed i soci comprando con i nostri "soldi in pancia" massici quantità ad enormi bot / Btp dei ministri allo stato od enormi cartelle d azionariato extra valuta dollari yen scommettendo a far i guadagni o rendite per far i volumi sugli utili ed il dividendo netto nei finali dell’Anni ai soci con stacco ! Ma attinenendossi in restrizioni del Rischio per divieto.  
+Se in un dato momento la banca ha bisogno di denaro velocemente, la Tesoreria lo reperisce attraverso il mercato interbancario (prestiti a brevissimo termine tra banche) o attraverso operazioni con la Banca Centrale Europea. Al contrario, se ci sono eccedenze di liquidità, le investe temporaneamente per non tenerle ferme.
 
-## 4. Planning & Controllo di Gestione (P&C)
-I cosidetti "Signori dei Budget Excel o Powerbi / le Dashboard!". L'Aziende grandissime navigheranno ciecamente d'ostacoli in anno senza i pre-pianificatori.
-Sei a Milano base e in area IT il Dirigente ha voglia in fare i grandi datacenter ed App nuove dal costo spesa ad impiego e per mille sviluppatoti a parcella milioni per le startup! I Direttorati commerciale chiedo un milione extra spesa su budget per campagne lecchesi... Si approda al P&C.  Loro raccolgono, ed approvano e ridimensioneranno.
-Pianifica un Budget a Gennaoi, allocandolo di Euro e fissa gli obbiettivi minimi agli SLA ai Target "Per farti far codesta, voi in Rete dovete portarci ai Dicembre a mille prestiti per far la quadra spese!". Loro redigono o pre-consultano o monitorato e bacchettanono (Scostamento di budget ai trimestre od All Analisi d'Varianzi o Forecasting su preveggenaz dei costi che eccedino limitari o i PnG (Profit and loss) aziendalie). Un polso freddo all’amministrazione della Nave da timoni.  
+## ALM: bilanciare attivi e passivi
 
-## 5. Il Bilancio e Amministrazione Fiscale (Accaunting)
-Nulla si muove se qui il dato dell Amministrazione o il C.f.O  firma i libri. Quest dipartimente "Accounting e l Amministrazione" ha in cuore ad esempio:
-Il Contabile Generale, il famigerato Bilancio consolidatoi d'Gruppi Esterne Banche ad anno pre-pubblico in stampa per soci d'azionaritato d Borsa, le tasse Fiscale dello strato su utile d’Ires Irap o trattenuta in Fisco tributi, Il Partite di Gironi di sedi ecc ed i saldi delle migliaia ai dipendente in nota paghe... E siede per i tavoli per stesura in trimestri ad affiancato o per le chiusure delle Relazione delle Pwc o Big Four e società a controllate dell revisione ad Auditing (perchè se i nostri numeri in stampa pubblica per l bilancio sono artefatte dal management pe ril tarocccaggi e frodarne un Falso i bilancio a mercato ne scatterreb il Crack al default di catene come caso noto dei crac ai colossi italiani al duemila... E la Galera od il gabbio !
+L'**Asset & Liability Management (ALM)** si occupa di un problema tipico delle banche: le scadenze e i tassi di interesse degli impieghi (i prestiti fatti ai clienti) spesso non coincidono con quelli della raccolta (i depositi dei clienti).
 
-Ti senti frastornnato? Il C.f.o Dipartments per una banca risulta un ufficio elitario o collerotto stretto ma il motore fondante della ricchezze per un "Agente finanziariali " o intermediari o che fa banche ... Quindi le loro noiosissime excel tabelle ai grafici ti garantiscono, ti paghino solido a cadenza ferma in 27 ed ad accrescere stime. Ben trovato ai numeri! "In bocca un buon rendimento per gli Spread d'avvio carriera!!". E buon avvii.
+Per esempio, se la banca ha erogato mutui a tasso fisso al 2% per 30 anni, ma nel frattempo i tassi di mercato salgono e deve pagare il 4% sui depositi, perde denaro ogni giorno. L'ALM gestisce questi disallineamenti usando strumenti finanziari appositi (come i derivati di copertura) per proteggere il margine della banca.
+
+## Investimenti di proprietà (Proprietary Trading)
+
+La banca può investire una parte del proprio capitale (non quello dei clienti, ma quello dell'azienda stessa) nei mercati finanziari. Questo avviene attraverso il team di **finanza proprietaria**, che acquista e vende titoli di Stato, obbligazioni o altri strumenti finanziari con l'obiettivo di generare rendimenti per la banca.
+
+## Pianificazione e Controllo di Gestione
+
+Il team di **Planning & Control** definisce ogni anno i budget per ogni area aziendale e verifica periodicamente che le spese e i ricavi siano in linea con le previsioni. Produce report trimestrali per il management, segnalando eventuali scostamenti rispetto agli obiettivi e proponendo azioni correttive.
+
+## Bilancio e Contabilità (Accounting)
+
+Il team di contabilità registra tutte le operazioni finanziarie dell'azienda e redige il **bilancio annuale**, che viene pubblicato e certificato da revisori contabili esterni (le cosiddette "Big Four"). Il bilancio deve rispettare gli standard contabili internazionali (IFRS) ed è uno strumento fondamentale per la trasparenza verso azionisti, investitori e autorità di vigilanza.
+
+Il team si occupa anche del calcolo e del versamento delle imposte (IRES, IRAP) allo Stato.

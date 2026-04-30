@@ -1,30 +1,48 @@
-# Policy - Sicurezza sul Posto di Lavoro e Salute (D.Lgs 81/08)
+# Salute e Sicurezza sul Posto di Lavoro
 
-Benvenuti a tutti e un cordiale augurio d'inizio! In quanto banca non mandiamo i dipendenti sulle impalcature e raramente incontriamo macchinari e presse pericolosi, per questo si tende erroneamente ad ignorare il senso e al rispetto per quest'area o "H&S - Health and safety ". Ma i rischi esistono, eccome. Nel tuo ruolo da impiegato, quadro o cassiere – e a fronte del possente "Decreto Legislativo Nazionale per Lavoratori 81/2008" – l'Azienda (ed ogni singolo lavoratore per se stesso) risponde rigorosamente su molteplici adempimenti sanitari per scongiurare danni psico-motori a lungo termine, stress grave psicotico, o il non saper cosa fare all'udire impellente o i forti rintocchi alle sirene d un Allarmo antincendio o la minaccia Rapina alla rete dipendenza !
+## Il quadro normativo
 
-## 1. Ergonomia e Sicurezza ai Videoterminali (Il tuo Desk quotidiano)
-Quasi la totalità del nostro numeroso personale è inserito nella categoria giuridica di "Videoterminalista". Significa che l'attrezzo da lavoro è un PC o Laptop con cui fisserai stabilmente lo schermo per svariate e svariati (dalle ore o per i 20 ore e più a settimana). I disturbi ad infortunio ad essa congiunti nel molto tempo prolungatosi causano miopie e bruciori a vista "Sindrome Visus", dolori e tendiniti a carpale/polso o gravissime e lombosciatalgie e cervicobrachialgie della zona colonna (Mal di sedia o erniali da posizioni!).
-- **Uso dei Dispositivi:** Assicurati sempre che il monitor del fisso al desk sia altezza occhi od all'asse visivo e posto fronte / schiena a finestr per l abbaglio diretto ai riflessii accecanti (No retro finestre ne finestrelle fronte) o la luce ne devierà a contrast. Utilizzando poltroniche certificate a reclinazione del lombari regolabile ai pedane per ginocchi al rialzo. Usa Docking o un mouse/ keyboard non i touchpad strett per lunghi excel!.
-- **Le Micropause Obbligate "Dei 15 Minuti":** Nessun manager ti accuserà per questo! "La legge del quindicesimo ogni Due ore d'Impiego fisso" garantisce per stacchi dove devi mutare attivit e distogliere obbligat le viste dei neon blu per focolare riposi visivi e passeggiate ad allungo e in fotocopiatric per sgravare scheltrico posizioni bloccate!.
-- **La Formazione Videoterminale su L LMS Extranet:** Ad entrata sei un tenut (pena e disattivazioni PC!) nel completi entro 60 Gg dell e un Corso Virtual ad slide obblgatorii e quiz in "Sicurez Generale a Rischio Specifici Video terminal" d 4 o otto H.! 
+La banca garantisce un ambiente di lavoro sicuro per tutti i propri dipendenti, nel rispetto del **Decreto Legislativo 81/2008** (Testo Unico sulla Salute e Sicurezza sul Lavoro). Sebbene lavorare in un ufficio bancario comporti rischi diversi rispetto a un'attività industriale, alcune problematiche vanno comunque prevenute con attenzione: disturbi muscolo-scheletrici legati alla postura, affaticamento visivo, stress lavorativo e, per chi lavora in filiale, il rischio di eventi critici come le rapine.
 
-## 2. Sorveglianza Sanitaria e il Medico Competente
-Non sei abbanndonato e alla poltrona! I Videoterminalisti sottostanti ai decrtei con l'impegno massivo a video, hanno le scadenze: 
-- Ogni 5 anni (O per 2 e biennal se "Oltre e cinquanqutacinquenn" Over 55 et in deabolar visiv!). Avrai un appuntament dal **Medico del Lavoro o l Competenti aziendali**: ti misureranno ad opti o tabella snellen al vicin visus a contrast o muscolo scheltra. In caso per per gravi difetti insorge l azien potr o ti ordiner un paio d Lenti correttiva "Ad Hoc" e e a fattur a noi e caricate su VDT espost i filtri PC! 
+## Lavorare al computer: i Videoterminalisti
 
-## 3. Gestione ed Emergenze o Antincendio
-Ogni e direzioni O ai Grandis edifici Headquarter ad in Hub Filaili ha rigidi i planimet e o gli standard d e d evacuazione "Esod e d Estintorie ed Vie e Fugg!! "
-Vuoto o ad ingombri e sbarramanti di mobili: Gli ingressi o le uscit a sicureza maniglione o gli allarm "No borste ne e dei portaombrel d ' intraloc e al panico!!" Devono sempre sgombr da cartaccie nei corridor e pavimenti l i paviment!. 
-- **La Squadra Di Soccorsi e Emergenza o A.S. o ad ADD (Antindced / Primari Soccors "Le Croce e Verde!!)":** Noterai collegh in e per e ai filiai nomin in plache al muri (Es mario / l ross e o giada ecc!!). Quello i son colllghe che l Azienda s'è profu pre.ed addrestrat con un dur camp e a lezioni ed a defibrillator in prova ed a pompe i mani cheti in us per pompier per far da "CAPI  e Evacua ! ". Si loro e ti dranno d a l'allarme se un server ed i fumo i prendono ecc o colassat un collegeto e loro i gestin il c. d. defbrillatore a AED in sal !!. Ascoltate in simulazioni provi!! Nessun prend o l L ascensori n alll arm!. 
+Chi trascorre più di 20 ore a settimana davanti a uno schermo è classificato per legge come **"Videoterminalista"** e ha diritto a specifiche tutele.
 
-## 4. Rapina e Sicurezza Fisica (Specifico per Chi sta in Rete)
-A le divers dall i Uffi. o i ed uffici dirzioni ch entr con d badgets nominative !. La RETS a i filiale al "Pubbic i clientee " pu subir le aggressionio a minacc de Rapine !! e per i e cash  o per ed arrabbiatur folle!! 
-La banc a ad polcye pre-ved un decaloghett rigist. e salvasvita:
-- Nessun d i mai devn a fer o l' erooii su atti / Rapitor in filai! Il soldo n la cassa n e tua , l Azienda i li assuir per 100 ! a perdite!! Asocnta l esigienz d e d armat ! O i malivention non innervosend e a premer n il pulsantt ai soccors se ne no ha il perfett occulat visus ne l distrazioni !! e aspedd la fughi !! La vist dei dann n d post trapuma la hr offrie ed a su le spse L Assist Psicoterapici all equp!! !
-- "Clean / d' Desk e d Privecy : Non lasciare per un cartell od  e chiavette USB ad s i bachi e ne di banch de sportel al cliient la sera ai e furt! Tutti chiui  nei  mobileti i cassetii (Clean e DESK " e L sicuri uffficie!!! ").
+**La postazione di lavoro** deve essere organizzata correttamente:
+- Lo schermo va posizionato all'altezza degli occhi, non troppo vicino e non rivolto verso una finestra per evitare riflessi abbaglianti
+- La sedia deve essere regolabile e supportare correttamente la schiena
+- Tastiera e mouse devono essere posizionati in modo da non affaticare le braccia e i polsi
 
-## 5. La Tutela dello Smart Working (Lavoro Agile)
-Penserai che sul d a divano d e di casa non i non abbi a n il risk . Sbagit in pieno!
-Sei in t e tutt in lavor e ne rispndii se fai ad a d SmartWork!!. La direttiv L D.lg 81 ti espn in estension a " Infortunin s Il lavorio in intineres " (Cader su per gradini in c sa per prene il Lapttopp l a banca pag i gessi a INAIL! ma devi d averli i postazini o l ergonomiches !!. Se in divanot si pos in e su  l ginocchi portatilo ti sfasc n la shcie , te lo assum a tuo difet per d d  dichariazion! . Non lavora s i banch o i di baret all uscit ad a rischs  di furtt portatilit o cav o in postacci al di e precar per connett!!  
-Leggget le doc / in HR  portal e non farti mali in per di per i per le non currante distartteze ! 
-Grazie dall'Area Security, H&S & Facilities Management.
+**La pausa obbligatoria:** ogni due ore di lavoro continuativo al computer, il dipendente ha diritto a una pausa di almeno 15 minuti. Questo non significa smettere di lavorare, ma semplicemente svolgere attività che non richiedano l'uso dello schermo (una telefonata, una riunione, una passeggiata tra gli uffici).
+
+## Le visite mediche periodiche
+
+La banca dispone di un **Medico Competente** che effettua visite periodiche per i dipendenti esposti all'uso prolungato del computer:
+- Ogni **5 anni** per chi ha meno di 50 anni e non ha particolari problemi di salute
+- Ogni **2 anni** per chi ha più di 50 anni o ha già manifestato problemi alla vista
+
+Se la visita evidenzia un problema visivo legato all'uso del computer, la banca rimborsa le spese per occhiali o lenti correttive specifici per l'uso lavorativo.
+
+## Emergenze e procedure di evacuazione
+
+Ogni edificio aziendale è dotato di planimetrie con le vie di fuga, estintori e istruzioni di emergenza chiaramente visibili. Il dipendente deve:
+- Tenere libere le uscite di sicurezza da borse, scatole o altri oggetti che potrebbero ostacolare l'evacuazione
+- Non usare gli ascensori in caso di incendio o allarme
+- Seguire le istruzioni degli **Addetti all'Emergenza**, colleghi formati appositamente per gestire l'evacuazione e l'uso dei defibrillatori (DAE)
+
+Le prove di evacuazione vengono effettuate periodicamente e la partecipazione è obbligatoria.
+
+## Rischio rapina (per il personale di filiale)
+
+Chi lavora agli sportelli a contatto con il pubblico può, in casi rari, trovarsi di fronte a situazioni di rapina o minaccia. Le indicazioni dell'azienda sono chiare: **nessun comportamento eroico**. Il denaro e i beni materiali sono assicurati; la sicurezza delle persone viene prima di tutto.
+
+In caso di rapina, il dipendente deve:
+- Mantenere la calma e non compiere gesti bruschi
+- Seguire le richieste dell'aggressore senza opporre resistenza
+- Attivare il segnale di allarme silenzioso solo se può farlo senza rischi
+
+Dopo un evento traumatico, l'azienda mette a disposizione un **supporto psicologico gratuito** per tutti i dipendenti coinvolti.
+
+## Smart Working e sicurezza a casa
+
+Le norme sulla sicurezza si applicano anche quando il dipendente lavora da casa. Il dipendente è tenuto a lavorare in una postazione adeguata, con una sedia comoda, buona illuminazione e senza rischi elettrici o fisici. In caso di infortunio avvenuto durante l'orario di lavoro nel proprio domicilio, la copertura **INAIL** è comunque attiva.
