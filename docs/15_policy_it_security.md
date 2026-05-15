@@ -10,7 +10,7 @@ Per questo ogni dipendente ha un ruolo fondamentale nella protezione dei sistemi
 
 Il computer portatile, il telefono e gli altri strumenti tecnologici forniti dall'azienda sono messi a disposizione del dipendente esclusivamente per svolgere il lavoro. Non possono essere usati per:
 - Navigare su siti non lavorativi in modo continuativo (giochi, streaming, scommesse, ecc.)
-- Scaricare software o applicazioni non autorizzate
+- Scaricare software o applicazioni non autorizzate (è possibile aprire un ticket HDA per l'installazione di HW o SW autorizzato)
 - Essere prestati a familiari o amici, anche solo per un utilizzo occasionale
 
 Il dipendente non deve collegare al computer aziendale chiavette USB, hard disk esterni o altri dispositivi di archiviazione personali. Le porte USB possono essere bloccate a livello informatico proprio per evitare questo rischio.
